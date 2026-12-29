@@ -1,0 +1,3 @@
+*.cbz
+.venv/
+__pycache__/
